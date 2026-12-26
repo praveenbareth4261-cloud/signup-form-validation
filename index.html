@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup Form Validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <form id="signupForm">
+      <!-- Email Field -->
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input 
+          type="text" 
+          id="email" 
+          placeholder="Example@email.com" 
+          oninput="validateEmail()"
+        >
+        <p id="emailError" class="error-msg">
+          Make sure email is more than 3 characters and has @ and a .
+        </p>
+      </div>
+
+      <!-- Password Field -->
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input 
+          type="password" 
+          id="password" 
+          placeholder="Your Password" 
+          oninput="validatePassword()"
+        >
+        <p id="passwordError" class="error-msg">
+          Make sure password is more than 8 characters.
+        </p>
+      </div>
+
+      <!-- Success Message -->
+      <p id="successMsg" class="success-msg"></p>
+
+      <!-- Submit Button -->
+      <button type="submit" id="submitBtn">Submit</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
